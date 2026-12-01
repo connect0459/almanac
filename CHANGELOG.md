@@ -27,6 +27,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-01
+
+### Fixed
+
+#### MoonBit toolchain compatibility
+
+- Apply `moon fmt` and the deprecation fixes of the current toolchain: `derive` clauses are written as `#derive(...)` attributes and `Iter::new` is written as `Iter(...)`; the change is spelling only, so behavior and the public API are untouched (#115, #119)
+
+### Miscellaneous
+
+- **docs**: require full URLs for issue references, state that changelog entries are written in the Release PR, and polish the documentation wording to natural American English (#113, #114, #120)
+- **chore**: specify `language_version` for pre-commit hooks and bump `markdownlint-cli2` to 0.24.2 (#111, #112, #117, #121)
+- **ci**: bump `softprops/action-gh-release` from 3.0.3 to 3.0.4 and `hustcer/setup-moonbit` from 1.25 to 1.26 (#116, #118)
+- **note**: the sources are written for the current toolchain (`moon` 0.1.20261119), which CI installs as `latest`; older toolchains are not covered and may fail to build them
+
 ## [0.3.0] - 2026-10-24
 
 ### Added
@@ -135,7 +150,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
-[Unreleased]: <https://github.com/connect0459/almanac/compare/v0.3.0...HEAD>
+[Unreleased]: <https://github.com/connect0459/almanac/compare/v0.3.1...HEAD>
+[0.3.1]: <https://github.com/connect0459/almanac/compare/v0.3.0...v0.3.1>
 [0.3.0]: <https://github.com/connect0459/almanac/compare/v0.2.1...v0.3.0>
 [0.2.1]: <https://github.com/connect0459/almanac/compare/v0.2.0...v0.2.1>
 [0.2.0]: <https://github.com/connect0459/almanac/compare/v0.1.0...v0.2.0>
